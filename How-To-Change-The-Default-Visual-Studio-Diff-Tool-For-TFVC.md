@@ -9,4 +9,4 @@ You should see the Configure User Tools window. Click the "Add..." button to get
 
 ![Configure User Tools window](../docs/images/Configure User Tools.png) ![Compare Tool window](Configure Tool.png)
 
-Specify the file types that you want the new diff tool to be used to compare (use .* to specify all file types), make sure the Operation is set to Compare, set the Command to the diff tool executable's path, and specify the Arguments to pass to it (see section above for common diff tool arguments).
+Specify the file types that you want the new diff tool to be used to compare (use .* to specify all file types), make sure the Operation is set to Compare, set the Command to the diff tool executable's path, and specify the Arguments to pass to it (see [[Common Diff Tool Configurations For TFVC]] for common diff tool arguments).
