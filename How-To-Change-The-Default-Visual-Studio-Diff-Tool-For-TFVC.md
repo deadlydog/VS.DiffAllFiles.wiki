@@ -7,6 +7,6 @@ Tools -> Options... -> Source Control -> Plug-in Selection and make sure the cur
 
 You should see the Configure User Tools window. Click the "Add..." button to get the Configure Tool window.
 
-![Configure User Tools window](docs/images/Configure User Tools.png) ![Compare Tool window](docs/images/Configure Tool.png)
+![Configure User Tools window](https://github.com/deadlydog/VS.DiffAllFiles/blob/master/docs/images/Configure%20User%20Tools.png) ![Compare Tool window](https://github.com/deadlydog/VS.DiffAllFiles/blob/master/docs/images/Configure%20Tool.png)
 
 Specify the file types that you want the new diff tool to be used to compare (use .* to specify all file types), make sure the Operation is set to Compare, set the Command to the diff tool executable's path, and specify the Arguments to pass to it (see [[Common Diff Tool Configurations For TFVC]] for common diff tool arguments).
