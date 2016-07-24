@@ -1,6 +1,6 @@
 The original information shown here was taken from [James Manning's wonderful blog post](https://blogs.msdn.microsoft.com/jmanning/2006/02/20/diffmerge-configuration-in-team-foundation-common-command-and-argument-values/). He also shows the arguments to use for many merge tools as well.
 
-Here is a list of common Diff (i.e. Compare) Tools and the default Command and Arguments that should be used with them. See the section below for how to access the window that these settings should be used in.
+Here is a list of common Diff (i.e. Compare) Tools and the default Command and Arguments that should be used with them. See [[How To Change The Default Visual Studio Diff Tool For TFVC]] for how to access the window that these settings should be used in.
 
 | Product | Command | Arguments |
 |---|---|---|
