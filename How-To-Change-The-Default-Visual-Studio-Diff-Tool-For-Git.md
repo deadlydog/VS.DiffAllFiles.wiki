@@ -1,0 +1,3 @@
+For changes made in Git, Diff All Files will obey the rules specified in your .gitconfig files, just as the Git command line would.
+
+For more information, search the internet for something like "git change diff tool" and you should find links [like this one](http://stackoverflow.com/questions/6412516/configuring-diff-tool-with-gitconfig) to help you out. There's also [the official Git documentation](https://git-scm.com/docs/git-difftool) for reference as well.
