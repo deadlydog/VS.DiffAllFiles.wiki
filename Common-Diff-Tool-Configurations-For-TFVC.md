@@ -15,6 +15,7 @@ Here is a list of common Diff (i.e. Compare) Tools and the default Command and A
 | [SourceGear DiffMerge](http://www.sourcegear.com/diffmerge/downloads.html) | DiffMerge.exe | /title1=%6 /title2=%7 %1 %2 |
 | [Beyond Compare 3](http://www.scootersoftware.com/beta3/) | BComp.exe | %1 %2 /title1=%6 /title2=%7 |
 | [TortoiseMerge](http://tortoisesvn.tigris.org/TortoiseMerge.html) | TortoiseMerge.exe | /base:%1 /mine:%2 /basename:%6 /minename:%7 |
+| [TortoiseGitMerge](https://tortoisegit.org/) | TortoiseGitMerge.exe | /base:%1 /mine:%2 /basename:%6 /minename:%7 |
 | [Visual SlickEdit](http://www.slickedit.com/) | win\vsdiff.exe | %1 %2 |
 
 And here is a legend for what each of the arguments mean:
