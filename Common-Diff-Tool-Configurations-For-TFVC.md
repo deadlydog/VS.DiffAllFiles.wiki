@@ -4,7 +4,8 @@ Here is a list of common Diff (i.e. Compare) Tools and the default Command and A
 
 | Product | Command | Arguments |
 |---|---|---|
-| TFS default | diffmerge.exe | %1 %2 %6 %7 %5 /ignorespace |
+| TFS default (Visual Studio 2015 and lower) | diffmerge.exe | %1 %2 %6 %7 %5 /ignorespace |
+| TFS default (Visual Studio 2017+) | vsdiffmerge.exe | %1 %2 %6 %7 %5 /ignorespace |
 | [WinDiff](http://msdn.microsoft.com/library/default.asp?url=/library/en-us/tools/tools/windiff.asp) | windiff.exe | %1 %2 |
 | [DiffDoc (for Word files)](http://www.softinterface.com/MD/MD.htm) | DiffDoc.exe | /M%1 /S%2 |
 | [WinMerge](http://winmerge.sourceforge.net/) | winmerge.exe | /ub /dl %6 /dr %7 %1 %2 |
@@ -29,3 +30,5 @@ And here is a legend for what each of the arguments mean:
 * %7 = Modified file label (The label for the %2 file)
 * %8 = Base file label (The label for the %3 file)
 * %9 = Merged file label (The label for the %4 file) 
+
+VsDiffMerge.exe can be found at a location like `C:\Program Files (x86)\Microsoft Visual Studio\2017\WDExpress\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe`.
