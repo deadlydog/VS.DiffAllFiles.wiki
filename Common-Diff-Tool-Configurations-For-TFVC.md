@@ -14,7 +14,9 @@ Here is a list of common Diff (i.e. Compare) Tools and the default Command and A
 | [Araxis](http://www.araxis.com/merge/command_line.html) | compare.exe | /wait /2 /title1:%6 /title2:%7 %1 %2 |
 | [Compare It!](http://www.grigsoft.com/wincmp.htm) | Wincmp3.exe | %1 /=%6 %2 /=%7 |
 | [SourceGear DiffMerge](http://www.sourcegear.com/diffmerge/downloads.html) | DiffMerge.exe | /title1=%6 /title2=%7 %1 %2 |
-| [Beyond Compare 3](http://www.scootersoftware.com/beta3/) | BComp.exe | %1 %2 /title1=%6 /title2=%7 |
+| [Beyond Compare v2](http://www.scootersoftware.com/beta3/) | BC2.exe | %1 %2 /title1=%6 /title2=%7 |
+| [Beyond Compare v3](http://www.scootersoftware.com/beta3/) | BComp.exe (or BC3.exe) | %1 %2 /title1=%6 /title2=%7 |
+| [Beyond Compare v4](http://www.scootersoftware.com/beta3/) | BCompare.exe | %1 %2 /title1=%6 /title2=%7 |
 | [TortoiseMerge](http://tortoisesvn.tigris.org/TortoiseMerge.html) | TortoiseMerge.exe | /base:%1 /mine:%2 /basename:%6 /minename:%7 |
 | [TortoiseGitMerge](https://tortoisegit.org/) | TortoiseGitMerge.exe | /base:%1 /mine:%2 /basename:%6 /minename:%7 |
 | [Visual SlickEdit](http://www.slickedit.com/) | win\vsdiff.exe | %1 %2 |
